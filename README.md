@@ -24,7 +24,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 [![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Bobmaintain)](https://github.com/Bobmaintain)[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)](https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=jonahcnb.official@gmail.com)](jonahcnb.official@gmail.com)
 
 * **LinkedIn:** [Chidubem Nnaemeka Jonah](https://linkedin.com)
-* **Location:** Kuwait (Open to Global Remote B2B & Relocation Opportunities)
+* **Open to Global Remote B2B & Relocation Opportunities**
 
 
 -  <h3 align="left">Languages and Tools:</h3> <p align="center"> <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
