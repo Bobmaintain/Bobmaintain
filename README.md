@@ -1,8 +1,4 @@
-![](https://komarev.com/ghpvc/?username=Bobmaintain&color=green)
-
-[![Github visitors](https://visitor-badge.glitch.me/badge?page_id=Bobmaintain.visitor-badge)](https://github.com/Bobmaintain)
-
-[![Gist Badge](https://img.shields.io/badge/-Gist-555859?style=flat-square&logo=Github&logoColor=white&link=https://gist.github.com/Bobmaintain)](https://gist.github.com/Bobmaintain)
+![](https://komarev.com/ghpvc/?username=Bobmaintain&color=green)[![Gist Badge](https://img.shields.io/badge/-Gist-555859?style=flat-square&logo=Github&logoColor=white&link=https://gist.github.com/Bobmaintain)](https://gist.github.com/Bobmaintain)
 
    #                                                          Hi there! I am Chidubem Nnaemeka 'Bob-Nelson' Jonah 👋
    ##                                               Data Engineer | B. Agric (Animal Science) | Precision Livestock | AgriTech Automation | Cold-Chain Analytics | Agribusiness Logistics | TEFL Certified Tech Writer
@@ -52,29 +48,10 @@ style="vertical-align:top; margin: 4px"></p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Bobmaintain&" alt="Bobmaintain" /></p>
 
 
-
 <h3 align="left">GitHub Activity Graph:</h3>
 
 
-
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
-
-<h3 align="left">Awards and Trophies:</h3>
-
-
-
-
-
-
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Bobmaintain&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-
-
-
 
 
 <h4 align="center">Welcome To My GitHub Profile! 😊😊😊</h4>
