@@ -14,7 +14,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 ### Featured AgTech & Logistics Systems
 * **[Herdlogix Cold-Chain Automation](https://github.com/Bobmaintain/Herdlogix-ColdChain-Automation):** Modular Python telemetry engine simulating real-time IoT temperature sensors, automated supply-chain logging, and cold-chain breach alerting.
 * **[Poultry Hatchery Genetics Data Warehouse](https://github.com/Bobmaintain/Poultry-Hatchery-Genetics-Data-Warehouse):** End-to-end Star Schema data warehouse transforming raw farm and hatchery logs into normalized Fact and Dimension tables.
-* **[Autonomous Livestock Herd Telemetry Pipeline](https://github.com):** Streaming ingestion and cleaning pipeline for continuous IoT cattle collar sensor data.
+* **[Autonomous Livestock Herd Telemetry Pipeline](https://github.com/Bobmaintain/Autonomous-Livestock-Herd-Telemetry-Pipeline-):** Streaming ingestion and cleaning pipeline for continuous IoT cattle collar sensor data.
 * **[Automated Feed Formulation Cost Tracker](https://github.com):** API-driven ETL pipeline fetching live commodity prices to calculate daily livestock ration costs and track historical trends in SQL.
 
 ### Connect With Me
