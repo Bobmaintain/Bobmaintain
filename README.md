@@ -20,6 +20,9 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * **[Automated Feed Formulation Cost Tracker](https://github.com):** API-driven ETL pipeline fetching live commodity prices to calculate daily livestock ration costs and track historical trends in SQL.
 
 ### Connect With Me
+
+[![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Bobmaintain)](https://github.com/Bobmaintain)[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)](https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=jonahcnb.official@gmail.com)](jonahcnb.official@gmail.com)
+
 * **LinkedIn:** [Chidubem Nnaemeka Jonah](https://linkedin.com)
 * **Location:** Kuwait (Open to Global Remote B2B & Relocation Opportunities)
 
@@ -62,17 +65,5 @@ style="vertical-align:top; margin: 4px"></p>
 
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=Bobmaintain&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-
-
-- 📫 How to reach me:
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Bobmaintain)](https://github.com/Bobmaintain)[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)](https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=jonahcnb.official@gmail.com)](jonahcnb.official@gmail.com)
-
-
-
-- ⚡ Fun fact: I love music🎼, driving🚕, travelling✈, and ofcourse <>coding</>💻.
-
-
 
 <h4 align="center">Welcome To My GitHub Profile! 😊😊😊</h4>
