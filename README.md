@@ -18,11 +18,13 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * **[Automated Feed Formulation Cost Tracker](https://github.com/Bobmaintain/Automated_Feed_Formulation_Cost_Tracker):** API-driven ETL pipeline fetching live commodity prices to calculate daily livestock ration costs and track historical trends in SQL.
 
 ### Connect With Me
+* **Open to Global Remote B2B & Relocation Opportunities**
+  
 * [![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Bobmaintain)](https://github.com/Bobmaintain)
 * [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)](https://www.linkedin.com/in/chidubem-nnaemeka-jonah-gas-mnsap-72a13b7b)
 * [![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=jonahcnb.official@gmail.com)](jonahcnb.official@gmail.com)
 
-* **Open to Global Remote B2B & Relocation Opportunities**
+
 
 
 
