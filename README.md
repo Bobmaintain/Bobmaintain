@@ -9,7 +9,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * **Languages & Processing:** Python (Pandas, NumPy, OOP), SQL (PostgreSQL, MySQL, SQL Server)
 * **Data Engineering & Warehousing:** Apache Airflow, Apache Spark, Star Schema Modeling, ETL/ELT Automation
 * **Cloud & DevOps:** AWS (S3), Google Cloud Storage, Docker, Git / GitHub Actions
-* **Domain Focus:** Precision Livestock Farming, IoT $ Edge Data, Feed Formulation Analytics, Hatchery Genetics, Cold-Chain Fleet Telemetry
+* **Domain Focus:** Precision Livestock Farming, IoT & Edge Data, Feed Formulation Analytics, Hatchery Genetics, Cold-Chain Fleet Telemetry
 
 ### Featured AgTech & Logistics Systems
 * **[Herdlogix Cold-Chain Automation](https://github.com/Bobmaintain/Herdlogix-ColdChain-Automation):** Modular Python telemetry engine simulating real-time IoT temperature sensors, automated supply-chain logging, and cold-chain breach alerting.
