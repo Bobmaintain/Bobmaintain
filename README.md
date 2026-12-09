@@ -40,6 +40,11 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 
 
 
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain)](https://git.io/streak-stats)
+
+
+
 <h3 align="left">GitHub Activity Graph:</h3>
 
 
