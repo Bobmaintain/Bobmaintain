@@ -32,12 +32,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 
 
 
-<p><img align="left" src="https://github-readme-activity-stats.ashutosh-dwivedi0710.workers.dev/stats?username=Bobmaintain&show_icons=true&locale=en&layout=compact" alt="Bobmaintain" /></p>
-https://github-readme-activity-stats.ashutosh-dwivedi0710.workers.dev/stats?username=Bobmaintain
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Bobmaintain&show_icons=true&locale=en" alt="Bobmaintain" /></p>
-
-
+<p><img align="left" src="https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain&show_icons=true&locale=en&layout=compact" alt="Bobmaintain" /></p>
 
 <h3 align="left">GitHub Activity Stats:</h3>
 
