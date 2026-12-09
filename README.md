@@ -34,15 +34,13 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 
 <p><img align="left" src="https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain&show_icons=true&locale=en&layout=compact" alt="Bobmaintain" /></p>
 
+
 <h3 align="left">GitHub Activity Stats:</h3>
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain)](https://git.io/streak-stats)
 
 
-
 <h3 align="left">GitHub Activity Graph:</h3>
-
-
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
