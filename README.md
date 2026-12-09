@@ -27,12 +27,12 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 
 <h3 align="left">GitHub Streak Stats:</h3>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain&theme=jolly)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain&theme=nightowl)](https://git.io/streak-stats)
 
 
 <h3 align="left">GitHub Activity Graph:</h3>
 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=nightowl)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 <p align="center"> 
