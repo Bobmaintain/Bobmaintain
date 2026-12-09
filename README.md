@@ -39,6 +39,11 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 
 
 
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+
+
+
 <p align="center"> 
    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px">
    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" alt="sql" height="40" style="vertical-align:top; margin:4px"> 
