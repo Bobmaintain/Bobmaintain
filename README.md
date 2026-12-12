@@ -20,7 +20,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 ### Authored course
 * **[Build Microservices Web Apps with RabbitMQ, React-TSX and Django](https://www.educative.io/courses/build-microservices-web-apps-with-rabbitmq-react-tsx-and-django)**
 
-### Connect With MMe
+### Connect With Me
 
 * **Open to Global Remote B2B & Relocation Opportunities**
   
