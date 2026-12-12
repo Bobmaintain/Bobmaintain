@@ -17,7 +17,11 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * **[Autonomous Livestock Herd Telemetry Pipeline](https://github.com/Bobmaintain/Autonomous-Livestock-Herd-Telemetry-Pipeline-):** Streaming ingestion and cleaning pipeline for continuous IoT cattle collar sensor data.
 * **[Automated Feed Formulation Cost Tracker](https://github.com/Bobmaintain/Automated_Feed_Formulation_Cost_Tracker):** Python ETL pipeline for livestock feed cost tracking, integrating agricultural commodity prices, ration cost calculation, and SQL-based historical data management.
 
-### Connect With Me
+### Authored course
+* **[Build Microservices Web Apps with RabbitMQ, React-TSX and Django](https://www.educative.io/courses/build-microservices-web-apps-with-rabbitmq-react-tsx-and-django)**
+
+### Connect With MMe
+
 * **Open to Global Remote B2B & Relocation Opportunities**
   
 * [![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Bobmaintain)](https://github.com/Bobmaintain)
