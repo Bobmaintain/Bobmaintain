@@ -17,7 +17,7 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * **[Autonomous Livestock Herd Telemetry Pipeline](https://github.com/Bobmaintain/Autonomous-Livestock-Herd-Telemetry-Pipeline-):** Streaming ingestion and cleaning pipeline for continuous IoT cattle collar sensor data.
 * **[Automated Feed Formulation Cost Tracker](https://github.com/Bobmaintain/Automated_Feed_Formulation_Cost_Tracker):** Python ETL pipeline for livestock feed cost tracking, integrating agricultural commodity prices, ration cost calculation, and SQL-based historical data management.
 
-### Authored course
+### Authored Course
 * **[Build Microservices Web Apps with RabbitMQ, React-TSX and Django](https://www.educative.io/courses/build-microservices-web-apps-with-rabbitmq-react-tsx-and-django)**
 
 ### Connect With Me
@@ -29,12 +29,12 @@ I build automated data pipelines and analytical warehouses for **AgTech, precisi
 * [![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=jonahcnb.official@gmail.com)](jonahcnb.official@gmail.com)
 
 
-<h3 align="left">GitHub Streak Stats:</h3>
+<h3 align="left">GitHub Streak Stats</h3>
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Bobmaintain&theme=nightowl)](https://git.io/streak-stats)
 
 
-<h3 align="left">GitHub Activity Graph:</h3>
+<h3 align="left">GitHub Activity Graph</h3>
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bobmaintain&theme=nightowl)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
